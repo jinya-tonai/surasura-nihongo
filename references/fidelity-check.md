@@ -1,7 +1,5 @@
 # 意味検算（推敲後の照合）
 
-出典: ja-slop-review の意味検算（段落ごとの印の数え比べ。原案は meiseki の意味検算と yomiyasu の diff 検査）、nihongo-check の diff 検査（数値、日時、確信度の語彙表の増減）、natural-japanese の newfacts（改稿にだけある数値と固有名詞の洗い出し）。手順は本ファイルの言葉で再構成しています。
-
 ## 手順
 
 改稿の段落ごとに、原文と次を数え比べます。

@@ -20,24 +20,3 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
----
-
-This skill integrates ideas from the following MIT-licensed projects.
-Their rule texts are not copied verbatim; they are re-expressed in this
-repository's own words. Copyright notices of the original projects:
-
-- yomiyasu: Copyright (c) 2026 nanaism
-- natural-japanese: Copyright (c) 2026 coji
-- nihongo: Copyright (c) 2026 AnIT012
-- humanizer-ja (makotofalcon): Copyright (c) 2025 (holder name not stated in the original LICENSE)
-- humanizer-ja (gonta223): Copyright (c) 2025 Siqi Chen (original: blader/humanizer) / Copyright (c) 2026 SuguruKun_ai (Japanese version: humanizer-ja)
-- stop-ai-slop-jp: Copyright (c) 2026 Daichi Nagashima
-- natural-japanese-writing: Copyright (c) 2025 Siqi Chen (as stated in its LICENSE; the repository author is kojikojikojikoji)
-- ja-ai-polish: Copyright (c) 2026 ja-ai-polish contributors
-- japanese-humanizer: Copyright (c) 2026 日本語ヒューマナイザー管理者
-- humanizer: Copyright (c) 2025 Siqi Chen
-- claude-harness (ja-slop-review / ja-writing, reference): Copyright (c) 2026 ystk-kai
-
-cognitive-rhythm-writing by k16shikano is dedicated to the public domain
-under the Unlicense, per the author's licensing policy for public gists.
-Only its ideas are re-expressed here.

@@ -1,7 +1,5 @@
 # 語彙リスト（3段階）
 
-出典: stop-ai-slop-jp の頻度原則、gonta223/humanizer-ja の誤検知ガード、natural-japanese のコーパス校正（弱シグナルへの格下げ）、yomiyasu の語彙リスト群、natural-japanese-writing の実測降格。語の選定と段階付けは本スキルで再構成しています。
-
 判定は3段階です。
 
 - **Tier 1（常時候補）**: その語自体に問題があるもの。見つけたら直す候補にします。

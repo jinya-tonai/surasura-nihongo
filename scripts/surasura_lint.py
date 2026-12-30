@@ -1,16 +1,13 @@
 #!/usr/bin/env python3
-"""surasura_lint.py - surasura-nihongo 統合 lint
+"""surasura_lint.py - surasura-nihongo lint
 
 日本語文章のAI生成文に多い癖を、Python標準ライブラリだけで検出する。
 検出は「候補出し」であり、自動で書き換えはしない。文脈で問題ないものは残す。
 
-統合した検出項目の出典:
-- yomiyasu_lint (nanaism/yomiyasu): 比喩動詞、太字ラベル、ダッシュ、間の読点、文末繰り返し等
-- natural-japanese lint (coji): 禁止語、否定対比の多用、文長分散、体言止め欠如(長文のみ)
-- nihongo-check (AnIT012/nihongo): 数値・日時のdiff、同じ文末の連続、1文の長さ
-- natural-japanese-writing check.py (kojikojikojikoji): 段落ごとの癖の重なり、文長変動係数
-- japanese-humanizer profile (geonwoo-jeong): 文長100字超、読点過多、「の」連続、二重否定
-- stop-ai-slop-jp / humanizer-ja: 偏愛語・定型句は頻度で判定する
+検出項目には、比喩動詞、太字ラベル、ダッシュ、間の読点、文末繰り返し、
+定型句や頻出語の頻度、否定対比の多用、文長のばらつき、段落ごとの癖の
+重なり、長すぎる文、読点過多、二重否定などが含まれる。
+原文と改稿の比較では、数値・日付・否定・確信度語の増減を出す。
 
 使い方:
   python3 surasura_lint.py <ファイル> [--json]
@@ -205,7 +202,7 @@ def diff_texts(orig: str, revised: str):
 
 
 def main(argv=None):
-    ap = argparse.ArgumentParser(description="surasura-nihongo 統合 lint")
+    ap = argparse.ArgumentParser(description="surasura-nihongo lint")
     ap.add_argument("files", nargs="*", help="検査するファイル")
     ap.add_argument("--diff", nargs=2, metavar=("ORIG", "REV"), help="原文と改稿の意味ずれ検査")
     ap.add_argument("--json", action="store_true")

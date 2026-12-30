@@ -1,7 +1,5 @@
 # 第3層: 語彙・表現
 
-出典: yomiyasu（比喩動詞、直訳語の判定）、natural-japanese（読み手が分からない言い回し、演出語は削るだけ）、humanizer-ja 両版（パターン分類、誤検知ガード）、natural-japanese-writing（語彙の層、実測で降格した指標）、japanese-humanizer（翻訳調の分類、根拠の格付け）、nihongo（定着用語を言い換えない）。本ファイルの言葉で再構成しています。
-
 具体的な語のリストは `phrases.md` を参照します。ここでは判断の仕方を定めます。
 
 ## 判定の原則
